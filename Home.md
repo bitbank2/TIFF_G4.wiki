@@ -34,7 +34,7 @@ You can call this any time to close the file handle associated with your image. 
 This method decodes the current image and returns 1 if it succeeds.<br>
 <br>
 **int drawIcon(float scale, int iSrcX, int iSrcY, int iSrcWidth, int iSrcHeight, int iDestX, int iDestY, uint16_t usFGColor, uint16_t usBGColor);**<br>
-This method allows a portion (or whole) source TIFF image to output a scaled, antialiased color 'icon'. For example, a mobile weather display might select unique foreground and background colors for weather symbols generated from a source 1-bpp TIFF image. The pixels sent to the TIFFDRAW callback are RGB565 in big endian byte order. The destination x/y coordinates are passed to the TIFFDRAW callback so that the image can be placed on a specific spot on the output device.
+This method allows a portion (or whole) source TIFF image to output a scaled, antialiased color 'icon'. For example, a mobile weather display might select unique foreground and background colors for weather symbols generated from a source 1-bpp TIFF image. The pixels sent to the TIFFDRAW callback are RGB565 in big endian byte order. The destination x/y coordinates are passed to the TIFFDRAW callback so that the image can be placed on a specific spot on the output device.<br>
 <br>
 **setDrawParameters(float scale, int iPixelType, int iStartX, int iStartY, int iWidth, int iHeight, uint8_t *p4BPPBuf);**<br>
 This method allows you to specify additional parameters to decode the image at a different scale and with optional anti-aliased output. The pixel type determines if anti-aliasing is used:
